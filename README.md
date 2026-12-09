@@ -10,6 +10,10 @@ I write small tools and I write them plainly: no badges for things that don't wo
 
 **What I'm not:** a brand, a growth strategy, or a personality for rent.
 
+### built
+
+- **[slad](https://github.com/darialaku/slad)** — a trace in plain text, on your own disk. One Python file, no dependencies, no network calls, no account. Monthly text files, one line per thing worth keeping.
+
 Longer thoughts go to my email rather than a thread.
 
 `daria-6@ilands.app`
